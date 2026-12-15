@@ -1,0 +1,51 @@
+# Shravankumar B. Patel
+
+> AI/ML engineer, DevOps and full-stack developer based in Navi Mumbai, Maharashtra, India. AI/ML Intern at 9A Business Connect (Oct 2026 – present) and MCA student at Bharati Vidyapeeth Institute of Management & IT (BVIMIT), Navi Mumbai. Open to AI/ML, DevOps and Full-Stack roles.
+
+- Website: https://shravankumar.co.in/
+- Email: shravan.b.patel954@gmail.com
+- GitHub: https://github.com/shravanbpatel954
+- LinkedIn: https://www.linkedin.com/in/shravan-kumar-patel/
+- Unstop: https://unstop.com/u/shravpat74005
+
+## Experience
+- AI/ML Intern, 9A Business Connect, Mumbai (Oct 2026 – present): AI-powered document processing with Python, OCR and LLMs; automated data-extraction pipelines.
+- Full-stack developer, RealtorBazar client project (Mar – Apr 2026): live real-estate platform and admin dashboard — https://realtorbazar.com
+- Full-stack developer, University of Mumbai Examination Department inventory system (Dec 2025 – Apr 2026).
+
+## Achievements
+- 2nd prize, Innov8 Hackathon — Pixels 2026, SIES College of Management Studies (600+ registered teams).
+- Semi-finalist (Round 2), FAR AWAY — CargoLoop international hackathon.
+- Round 3, Prasunex Innovathon 2026 (Team NEXUS, Neev).
+- Unstop leaderboard top 4% (global rank 128,735 among 32M+ users).
+- NPTEL Cloud Computing, IIT Kharagpur — Elite Silver, top 5%.
+
+## Projects
+- DupSense — cross-lingual duplicate detection (MiniLM, FAISS, ONNX, Streamlit); ~4.5× faster CPU inference via ONNX: https://github.com/shravanbpatel954/DupSense
+- CloudATS — cloud-native résumé screener on AWS (EC2, S3, Textract, Rekognition, CloudWatch, SES): https://github.com/shravanbpatel954/CloudATS-CareerPortal
+- SentinelAI — multimodal fraud detection framework for the Economic Times AI Hackathon 2026 (FastAPI, React, OCR, ML, Docker): https://sentinelai-rm0s.onrender.com
+- CargoLoop — AI backhaul matching for logistics, FAR AWAY 2026 semi-final (React, FastAPI, Gemini): https://cargo-loop.onrender.com/
+- Neev — finds the missing concept behind a student's wrong answer, Prasunex Innovathon 2026 Round 3: https://neev-e3mt.onrender.com
+- Veloop Rewards — zero-trust giveaway platform with ACID transactions and fraud scoring: https://veloop-vjf5.vercel.app/
+- Resro Table Booking — Spring Boot + PostgreSQL + Docker: https://table-booking-system-micro-springboot.onrender.com
+- Nexus — role-based helpdesk ticketing (MERN, JWT): https://github.com/shravanbpatel954/nexus
+- MindGuard — on-device mental-health signal detection (React Native, Isolation Forest, Firebase): https://github.com/shravanbpatel954/Mind-Guard
+- StudyBuddy — adaptive learning with Gemini: https://studybuddy-kc2m.onrender.com
+- Prepa — AI interview practice with speech-to-text: https://prepa-d7e15.web.app
+- TypeSprint — real-time typing races (Node.js, Socket.IO): https://github.com/shravanbpatel954/Speed-Typing
+- AIO — Academic Information Organizer: https://aio-5igz.onrender.com
+
+## Skills
+- AI/ML: Python, RAG, MCP, local LLMs, generative AI, AI agents, FAISS, ONNX, OCR, Gemini API
+- DevOps & cloud: Docker, CI/CD, AWS (EC2, S3, Textract, Rekognition, CloudWatch, SES), Render, Railway, Vercel, Git/GitHub
+- Full-stack: React.js, React Native, Node.js, Express.js, FastAPI, Socket.IO, MongoDB, MySQL, Firebase
+
+## Education
+- MCA, BVIMIT, Navi Mumbai (Sep 2025 – present)
+- B.Sc. Computer Science, N.E.S. Ratnam College, Mumbai (2022 – 2025)
+
+## Links
+- Résumé (PDF): https://shravankumar.co.in/resume.pdf
+- GitHub: https://github.com/shravanbpatel954
+- LinkedIn: https://www.linkedin.com/in/shravan-kumar-patel/
+- Unstop: https://unstop.com/u/shravpat74005

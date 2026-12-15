@@ -1,79 +1,177 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="192x192" href="%PUBLIC_URL%/icon-192.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <meta name="color-scheme" content="dark" />
+    <title>Shravankumar Patel — AI/ML Engineer, DevOps & Full-Stack Developer | Navi Mumbai, India</title>
     <meta
       name="description"
-      content="Shravankumar B. Patel — Full-Stack Developer. Live client apps (RealtorBazaar), AI hackathon winner, MindGuard Android app, Mumbai University systems, StudyBuddy, React, Node.js, MongoDB, Docker, CI/CD."
+      content="Shravankumar B. Patel — AI/ML intern at 9A Business Connect and MCA student at BVIMIT, Navi Mumbai. Builds RAG, OCR + LLM document pipelines and semantic search (FAISS, ONNX); deploys on Docker, CI/CD and AWS; ships full-stack React/Node apps. 2nd prize Innov8 Hackathon (600+ teams), Unstop top 4%."
     />
-    <meta
-      name="robots"
-      content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
-    />
-    <meta name="googlebot" content="index,follow" />
+    <meta name="keywords" content="Shravankumar Patel, Shravan Patel, AI ML engineer Navi Mumbai, AI engineer Mumbai, DevOps engineer Mumbai, full stack developer Navi Mumbai, RAG, FAISS, ONNX, OCR, LLM, Docker, AWS, React, Node.js, MCA BVIMIT, portfolio" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
     <meta name="author" content="Shravankumar B. Patel" />
-    <meta
-      name="referrer"
-      content="strict-origin-when-cross-origin"
-    />
-    <meta
-      name="application-name"
-      content="Shravankumar Portfolio"
-    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <link rel="canonical" href="https://shravankumar.co.in/" />
-      <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPB97S2G50"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+    <link rel="alternate" hreflang="en-IN" href="https://shravankumar.co.in/" />
+    <link rel="alternate" hreflang="x-default" href="https://shravankumar.co.in/" />
+    <link rel="author" type="text/plain" href="https://shravankumar.co.in/humans.txt" />
+    <link rel="me" href="https://github.com/shravanbpatel954" />
+    <link rel="me" href="https://www.linkedin.com/in/shravan-kumar-patel/" />
 
-    gtag('config', 'G-RPB97S2G50');
-  </script>
-    
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Shravankumar B. Patel | Full-Stack Developer & AI Engineer" />
-    <meta property="og:description" content="Portfolio — RealtorBazaar (live), Hackathon 2nd prize, MindGuard Android, MU Inventory, StudyBuddy. shravankumar.co.in" />
+    <!-- Geo -->
+    <meta name="geo.region" content="IN-MH" />
+    <meta name="geo.placename" content="Navi Mumbai, Maharashtra, India" />
+    <meta name="geo.position" content="19.0330;73.0297" />
+    <meta name="geo.country" content="IN" />
+    <meta name="ICBM" content="19.0330, 73.0297" />
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Shravankumar Patel — AI/ML · DevOps · Full-Stack" />
+    <meta property="og:description" content="RAG and document-AI systems, Docker/AWS deployments and full-stack products. 2nd prize Innov8 Hackathon (600+ teams) · Unstop top 4%." />
     <meta property="og:url" content="https://shravankumar.co.in/" />
-    <meta property="og:site_name" content="Shravankumar Portfolio" />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Shravankumar Patel" />
+    <meta property="og:locale" content="en_IN" />
     <meta property="og:image" content="https://shravankumar.co.in/og-image.png" />
-    <meta property="og:image:alt" content="Shravankumar Portfolio" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Shravankumar Patel — AI/ML, DevOps and Full-Stack portfolio" />
+    <meta property="profile:first_name" content="Shravankumar" />
+    <meta property="profile:last_name" content="Patel" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Shravankumar | Full Stack Web Developer & DevOps" />
-    <meta name="twitter:description" content="Portfolio of Shravankumar B. Patel — full stack web developer and DevOps enthusiast with projects like StudyBuddy, Lakshwear, AIO and more." />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    
-    <title>Shravankumar B. Patel | Full-Stack Developer · shravankumar.co.in</title>
+    <meta name="twitter:title" content="Shravankumar Patel — AI/ML · DevOps · Full-Stack" />
+    <meta name="twitter:description" content="RAG and document-AI systems, Docker/AWS deployments and full-stack products. 2nd prize Innov8 Hackathon · Unstop top 4%." />
+    <meta name="twitter:image" content="https://shravankumar.co.in/og-image.png" />
+    <meta name="twitter:image:alt" content="Shravankumar Patel — AI/ML, DevOps and Full-Stack portfolio" />
+    <link rel="alternate" type="text/plain" href="https://shravankumar.co.in/llms.txt" title="LLM-readable profile" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPB97S2G50"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-RPB97S2G50');
+    </script>
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Shravankumar B. Patel",
-        "url": "https://shravankumar.co.in/",
-        "jobTitle": "Full-Stack Developer",
-        "email": "shravan.b.patel954@gmail.com",
-        "sameAs": [
-          "https://github.com/shravanbpatel954",
-          "https://www.linkedin.com/in/shravan-kumar-patel/"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://shravankumar.co.in/#person",
+            "name": "Shravankumar B. Patel",
+            "alternateName": ["Shravankumar Patel", "Shravan Patel", "Shravankumar Bhavrlal Patel"],
+            "url": "https://shravankumar.co.in/",
+            "image": "https://shravankumar.co.in/og-image.png",
+            "givenName": "Shravankumar",
+            "familyName": "Patel",
+            "nationality": { "@type": "Country", "name": "India" },
+            "homeLocation": { "@type": "Place", "name": "Navi Mumbai, Maharashtra, India", "geo": { "@type": "GeoCoordinates", "latitude": 19.033, "longitude": 73.0297 } },
+            "hasOccupation": [
+              { "@type": "Occupation", "name": "AI/ML Engineer", "occupationLocation": { "@type": "City", "name": "Mumbai" }, "skills": "Python, RAG, LLMs, OCR, FAISS, ONNX, AI agents, MCP" },
+              { "@type": "Occupation", "name": "DevOps Engineer", "occupationLocation": { "@type": "City", "name": "Mumbai" }, "skills": "Docker, CI/CD, AWS EC2, S3, CloudWatch, Render, Vercel" },
+              { "@type": "Occupation", "name": "Full-Stack Developer", "occupationLocation": { "@type": "City", "name": "Mumbai" }, "skills": "React, React Native, Node.js, Express, FastAPI, Spring Boot, MongoDB, MySQL, PostgreSQL" }
+            ],
+            "jobTitle": ["AI/ML Engineer", "DevOps Engineer", "Full-Stack Developer"],
+            "description": "AI/ML intern building OCR + LLM document pipelines, RAG and semantic search; also DevOps (Docker, CI/CD, AWS) and full-stack (React, Node.js) developer.",
+            "email": "mailto:shravan.b.patel954@gmail.com",
+            "worksFor": { "@type": "Organization", "name": "9A Business Connect" },
+            "alumniOf": [
+              { "@type": "CollegeOrUniversity", "name": "Bharati Vidyapeeth Institute of Management & IT (BVIMIT), Navi Mumbai" },
+              { "@type": "CollegeOrUniversity", "name": "N.E.S. Ratnam College of Arts, Science & Commerce, Mumbai" }
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Navi Mumbai",
+              "addressRegion": "Maharashtra",
+              "addressCountry": "IN"
+            },
+            "knowsAbout": ["Retrieval-Augmented Generation", "Semantic search", "FAISS", "ONNX", "OCR", "Large Language Models", "AI agents", "MCP", "Docker", "CI/CD", "AWS", "React", "React Native", "Node.js", "Spring Boot", "MongoDB", "MySQL", "PostgreSQL"],
+            "award": [
+              "2nd Prize, Innov8 Hackathon — Pixels 2026 (600+ teams)",
+              "Semi-finalist, FAR AWAY international hackathon 2026",
+              "Round 3, Prasunex Innovathon 2026",
+              "Unstop leaderboard — top 4%",
+              "NPTEL Cloud Computing — Elite Silver, top 5%"
+            ],
+            "sameAs": [
+              "https://github.com/shravanbpatel954",
+              "https://www.linkedin.com/in/shravan-kumar-patel/",
+              "https://unstop.com/u/shravpat74005"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://shravankumar.co.in/#website",
+            "url": "https://shravankumar.co.in/",
+            "name": "Shravankumar Patel — Portfolio",
+            "inLanguage": "en-IN",
+            "about": { "@id": "https://shravankumar.co.in/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://shravankumar.co.in/#profile",
+            "url": "https://shravankumar.co.in/",
+            "name": "Shravankumar Patel — AI/ML Engineer, DevOps & Full-Stack Developer",
+            "inLanguage": "en-IN",
+            "dateModified": "2026-12-15",
+            "isPartOf": { "@id": "https://shravankumar.co.in/#website" },
+            "mainEntity": { "@id": "https://shravankumar.co.in/#person" },
+            "primaryImageOfPage": "https://shravankumar.co.in/og-image.png"
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://shravankumar.co.in/#projects",
+            "name": "Selected projects by Shravankumar Patel",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "DupSense", "description": "Cross-lingual duplicate detection with MiniLM, FAISS and ONNX — 2nd prize, Innov8 Hackathon 2026.", "url": "https://github.com/shravanbpatel954/DupSense", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "CloudATS", "description": "Cloud-native résumé screener on AWS (EC2, S3, Textract, Rekognition, CloudWatch, SES).", "url": "https://github.com/shravanbpatel954/CloudATS-CareerPortal", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "SentinelAI", "description": "Multimodal fraud detection framework (FastAPI, React, OCR, ML, Docker) — ET AI Hackathon 2026.", "url": "https://sentinelai-rm0s.onrender.com", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 4, "item": { "@type": "CreativeWork", "name": "CargoLoop", "description": "AI backhaul matching for logistics with a Gemini dispatcher — FAR AWAY 2026 semi-final.", "url": "https://cargo-loop.onrender.com/", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 5, "item": { "@type": "CreativeWork", "name": "Neev", "description": "Traces a student's wrong answer to the missing concept — Prasunex Innovathon 2026 Round 3.", "url": "https://neev-e3mt.onrender.com", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 6, "item": { "@type": "CreativeWork", "name": "RealtorBazar", "description": "Live client real-estate platform and admin dashboard (React, Node.js, MongoDB).", "url": "https://realtorbazar.com", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 7, "item": { "@type": "CreativeWork", "name": "MindGuard", "description": "On-device mental-health signal detection app (React Native, Isolation Forest, Firebase).", "url": "https://github.com/shravanbpatel954/Mind-Guard", "creator": { "@id": "https://shravankumar.co.in/#person" } } },
+              { "@type": "ListItem", "position": 8, "item": { "@type": "CreativeWork", "name": "Veloop Rewards", "description": "Zero-trust giveaway platform with ACID transactions and fraud scoring.", "url": "https://veloop-vjf5.vercel.app/", "creator": { "@id": "https://shravankumar.co.in/#person" } } }
+            ]
+          }
         ]
       }
     </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-      AOS.init({
-        duration: 700,
-        once: true,
-      });
-    </script>
+    <noscript>
+      <!-- Plain-text profile for crawlers and readers without JavaScript -->
+      <main style="font-family:system-ui;max-width:720px;margin:40px auto;padding:0 16px;color:#eee;background:#0b0c0e">
+        <h1>Shravankumar B. Patel — AI/ML Engineer, DevOps &amp; Full-Stack Developer</h1>
+        <p>Navi Mumbai, India · AI/ML Intern at 9A Business Connect · MCA, BVIMIT · shravan.b.patel954@gmail.com</p>
+        <h2>Highlights</h2>
+        <ul>
+          <li>2nd prize, Innov8 Hackathon — Pixels 2026 (600+ teams): DupSense cross-lingual duplicate detection with MiniLM, FAISS and ONNX.</li>
+          <li>Unstop leaderboard top 4% (rank 128,735 of 32M+).</li>
+          <li>CloudATS: cloud-native résumé screener on AWS EC2, S3, Textract, Rekognition, CloudWatch, SES.</li>
+          <li>RealtorBazar: live client real-estate platform (React, Node.js, MongoDB).</li>
+          <li>CargoLoop (FAR AWAY semi-final), Neev (Prasunex Innovathon Round 3), SentinelAI (ET AI Hackathon 2026), Veloop, MindGuard, StudyBuddy, Prepa, TypeSprint, Spring Boot table booking, University of Mumbai inventory system.</li>
+        </ul>
+        <p><a href="https://github.com/shravanbpatel954">GitHub</a> · <a href="https://www.linkedin.com/in/shravan-kumar-patel/">LinkedIn</a> · <a href="https://unstop.com/u/shravpat74005">Unstop</a></p>
+      </main>
+    </noscript>
   </body>
 </html>

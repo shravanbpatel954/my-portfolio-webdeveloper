@@ -1,0 +1,11 @@
+/* TEAM */
+Developer: Shravankumar B. Patel
+Role: AI/ML Engineer · DevOps · Full-Stack Developer
+Location: Navi Mumbai, Maharashtra, India
+GitHub: https://github.com/shravanbpatel954
+LinkedIn: https://www.linkedin.com/in/shravan-kumar-patel/
+
+/* SITE */
+Last update: 2026-12-15
+Standards: HTML5, CSS3, schema.org JSON-LD
+Components: React 18

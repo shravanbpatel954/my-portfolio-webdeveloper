@@ -1,12 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Main Portfolio Page -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shravankumar.co.in/</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://shravankumar.co.in/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shravankumar.co.in/" />
+    <image:image>
+      <image:loc>https://shravankumar.co.in/og-image.png</image:loc>
+      <image:title>Shravankumar Patel — AI/ML Engineer, DevOps and Full-Stack Developer, Navi Mumbai</image:title>
+    </image:image>
   </url>
-
+  <url>
+    <loc>https://shravankumar.co.in/resume.pdf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shravankumar.co.in/llms.txt</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
