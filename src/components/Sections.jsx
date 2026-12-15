@@ -50,11 +50,19 @@ export const About = () => (
         <p className="label">Experience</p>
         <ol className="xp">
           {experience.map((x) => (
-            <li key={x.org} className={`xp__item spot ${x.current ? 'is-current' : ''}`}>
+            <li
+              key={x.org}
+              className={`xp__item spot ${x.current ? 'is-current' : ''}`}
+              style={{ '--xc': accentOf(x.roles[0]) }}
+            >
               <span className="xp__dot" aria-hidden="true" />
               <div className="xp__head">
                 <h3>{x.title}</h3>
-                {x.current && <span className="badge badge--live">Current</span>}
+                {x.current && (
+                  <span className="badge badge--live xp__now">
+                    <i className="xp__live" aria-hidden="true" /> Current
+                  </span>
+                )}
               </div>
               <p className="xp__org">
                 {x.org} · <span>{x.place}</span>

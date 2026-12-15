@@ -1614,7 +1614,7 @@ body,
   top: 10px;
   bottom: 10px;
   width: 1px;
-  background: linear-gradient(var(--accent), var(--line-strong) 40%);
+  background: linear-gradient(var(--role-ai, #c8f169), var(--line-strong) 40%);
 }
 .xp__item {
   position: relative;
@@ -1623,9 +1623,140 @@ body,
   border: 1px solid var(--line);
   background: var(--surface);
 }
+/* The current job keeps its own role colour (AI/ML lime) whatever role
+   the page is themed for, so the highlight always means "current".
+   Effects: rotating light beam on the border, a soft shimmer sweep,
+   a pulsing timeline node with a light travelling down the line. */
+@property --xa {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
 .xp__item.is-current {
-  border-color: rgba(var(--accent-rgb), 0.4);
-  background: radial-gradient(100% 120% at 100% 0%, rgba(var(--accent-rgb), 0.08), transparent 60%), var(--surface);
+  border-color: color-mix(in srgb, var(--xc, var(--accent)) 30%, transparent);
+  background:
+    linear-gradient(105deg, transparent 42%, color-mix(in srgb, var(--xc, var(--accent)) 9%, transparent) 50%, transparent 58%),
+    radial-gradient(100% 120% at 100% 0%, color-mix(in srgb, var(--xc, var(--accent)) 12%, transparent), transparent 60%),
+    var(--surface);
+  background-size: 260% 100%, auto, auto;
+  background-position: 160% 0, 0 0, 0 0;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--xc, var(--accent)) 10%, transparent),
+    0 24px 60px -28px color-mix(in srgb, var(--xc, var(--accent)) 55%, transparent);
+  animation: xpShimmer 5.5s var(--ease) infinite;
+  transition: translate 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+.xp__item.is-current:hover {
+  translate: 0 -3px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--xc, var(--accent)) 25%, transparent),
+    0 30px 70px -26px color-mix(in srgb, var(--xc, var(--accent)) 70%, transparent);
+}
+@keyframes xpShimmer {
+  0%,
+  55% {
+    background-position: 160% 0, 0 0, 0 0;
+  }
+  100% {
+    background-position: -60% 0, 0 0, 0 0;
+  }
+}
+/* rotating beam on the border */
+.xp__item.is-current::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(
+    from var(--xa),
+    transparent 0 62%,
+    color-mix(in srgb, var(--xc, var(--accent)) 35%, transparent) 75%,
+    var(--xc, var(--accent)) 88%,
+    #fff 90%,
+    transparent 93%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  animation: xpBeam 4.5s linear infinite;
+  pointer-events: none;
+}
+@keyframes xpBeam {
+  to {
+    --xa: 360deg;
+  }
+}
+.xp__item.is-current .badge--live {
+  color: var(--xc, var(--accent));
+  border-color: color-mix(in srgb, var(--xc, var(--accent)) 40%, transparent);
+  background: color-mix(in srgb, var(--xc, var(--accent)) 10%, transparent);
+}
+.xp__now {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.xp__live {
+  position: relative;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.xp__live::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: currentColor;
+  animation: xpPing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes xpPing {
+  75%,
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+.xp__item:not(.is-current) {
+  opacity: 0.8;
+  transition: opacity 0.25s, translate 0.35s var(--ease);
+}
+.xp__item:not(.is-current):hover {
+  opacity: 1;
+  translate: 0 -2px;
+}
+/* light travelling down the timeline from the current job */
+.xp::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 10px;
+  width: 5px;
+  height: 46px;
+  border-radius: 5px;
+  background: linear-gradient(transparent, #c8f169, transparent);
+  filter: drop-shadow(0 0 6px #c8f169);
+  opacity: 0;
+  animation: xpTravel 3.6s var(--ease) infinite;
+  pointer-events: none;
+}
+@keyframes xpTravel {
+  0% {
+    top: 10px;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    top: calc(100% - 56px);
+    opacity: 0;
+  }
 }
 .xp__dot {
   position: absolute;
@@ -1638,8 +1769,15 @@ body,
   background: var(--bg);
 }
 .xp__item.is-current .xp__dot {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.15);
+  border-color: var(--xc, var(--accent));
+  background: var(--xc, var(--accent));
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--xc, var(--accent)) 20%, transparent);
+  animation: xpPulse 2.4s ease-in-out infinite;
+}
+@keyframes xpPulse {
+  50% {
+    box-shadow: 0 0 0 8px color-mix(in srgb, var(--xc, var(--accent)) 0%, transparent);
+  }
 }
 .xp__head {
   display: flex;
@@ -3466,5 +3604,17 @@ html {
   }
   .certs__head {
     align-items: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xp__item.is-current,
+  .xp__item.is-current::after,
+  .xp__item.is-current .xp__dot,
+  .xp__live::after,
+  .xp::after {
+    animation: none;
+  }
+  .xp::after {
+    display: none;
   }
 }
