@@ -61,7 +61,7 @@ export const unstop = {
 export const about = {
   photo: require('../img/profile.jpg'),
   paragraphs: [
-    'I’m an MCA student at BVIMIT, Navi Mumbai. I also work as an AI/ML intern at 9A Business Connect, where I build tools that read business documents and pull out the important details automatically, using OCR and AI language models.',
+    'I’m Shravankumar Patel — Shravan for short — an MCA student at BVIMIT, Navi Mumbai. I also work as an AI/ML intern at 9A Business Connect, where I build tools that read business documents and pull out the important details automatically, using OCR and AI language models.',
     'Before AI, I built websites and apps: a live real-estate platform for a client, an inventory system for the University of Mumbai, and mobile and real-time apps.',
     'So I don’t stop at the AI model. I also build the app around it and put it online, using Docker and the cloud.',
   ],

@@ -1,0 +1,257 @@
+# Shravankumar (Shravan) Patel — full profile
+
+> AI/ML engineer, DevOps and full-stack developer in Navi Mumbai, Maharashtra, India. AI/ML Intern @ 9A Business Connect. Open to AI/ML, DevOps & Full-Stack roles.
+
+Also known as: Shravankumar Patel, Shravan Patel, Shravan Kumar Patel, Shravankumar B. Patel, Shravan B. Patel, Shravankumar Bhavrlal Patel, Shravanakumar Patel, Shrawankumar Patel, Shrawan Patel, Shravan, Shravankumar.
+
+Website: https://shravankumar.co.in/ · Email: shravan.b.patel954@gmail.com · GitHub: https://github.com/shravanbpatel954 · LinkedIn: https://www.linkedin.com/in/shravan-kumar-patel/ · Unstop: https://unstop.com/u/shravpat74005
+
+## About
+I’m Shravankumar Patel — Shravan for short — an MCA student at BVIMIT, Navi Mumbai. I also work as an AI/ML intern at 9A Business Connect, where I build tools that read business documents and pull out the important details automatically, using OCR and AI language models.
+Before AI, I built websites and apps: a live real-estate platform for a client, an inventory system for the University of Mumbai, and mobile and real-time apps.
+So I don’t stop at the AI model. I also build the app around it and put it online, using Docker and the cloud.
+
+## Experience
+- AI/ML Intern — 9A Business Connect, Mumbai (Oct 2026 – present): Developing AI-powered document processing with Python, OCR and Large Language Models. Building automated data-extraction pipelines and optimising document-intelligence workflows.
+- Full-Stack Developer · client project — RealtorBazar, Remote (Mar – Apr 2026): Built and deployed a real-estate listings platform and admin dashboard for a property-broker client.
+- Full-Stack Developer · institutional — University of Mumbai — Examination Dept., Mumbai (Dec 2025 – Apr 2026): Inventory, billing and ledger system with role-based access and audit logs.
+
+## Projects
+
+### DupSense — Cross-lingual duplicate detection
+Page: https://shravankumar.co.in/projects/dupsense/
+2nd prize · Innov8 · Pixels 2026 · Backend & ML pipeline lead
+Finds the same record across 50+ languages — “Apple” = “りんご” = “सेब”.
+Problem: String matching can’t tell that “Apple”, “りんご” and “सेब” are the same record, so multilingual catalogues fill up with invisible duplicates.
+How it works: CSV → Multilingual MiniLM → L2-normalise → FAISS → Clusters → Clean set
+- 2nd prize among 600+ registered teams.
+- MiniLM embeddings + FAISS for fast semantic similarity search.
+- PyTorch → ONNX Runtime for ~4.5× faster CPU inference.
+- Streamlit app for real-time detection and cleaning.
+Stack: Python, MiniLM, FAISS, ONNX, Streamlit
+Code: https://github.com/shravanbpatel954/DupSense
+
+### CloudATS — Cloud-native résumé screener
+Page: https://shravankumar.co.in/projects/cloudats/
+AWS · 2026 · Full-stack & cloud
+Applicant tracking on AWS: OCR résumé parsing, weighted candidate ranking, automated emails.
+Problem: Recruiters drown in PDFs. Screening needs parsing, scoring and notifications without manual work.
+How it works: Upload → S3 → Textract OCR → Rekognition → Weighted scoring → Ranked pipeline → SES email
+- Automated résumé parsing, OCR, candidate evaluation and a recruiter dashboard.
+- Weighted scoring on skills, experience and keyword relevance with Excel/CSV export.
+- Deployed on EC2 with S3, Textract, Rekognition, CloudWatch monitoring and SES notifications.
+Stack: React, Node.js, Express, AWS EC2, S3, Textract, Rekognition, CloudWatch, SES
+Code: https://github.com/shravanbpatel954/CloudATS-CareerPortal
+
+### SentinelAI — Multimodal fraud detection
+Page: https://shravankumar.co.in/projects/sentinelai/
+ET AI Hackathon 2026 · 2026 · Developer
+Scores text, URLs, images, audio and documents for phishing and scam patterns in real time.
+Problem: Scams arrive as screenshots, links, voice notes and PDFs — single-signal filters miss most of them.
+How it works: Input → OCR / parsing → ML classifiers → Behavioural signals → Risk score
+- Analyses text, URLs, images, audio and documents for phishing and deceptive patterns.
+- OCR + machine learning + behavioural-signal analysis for real-time risk assessment.
+- Browser-extension shield that watches URLs, webmail and media, feeding one FastAPI analysis API.
+- Built for the Economic Times AI Hackathon 2026; containerised with Docker.
+Stack: Python, FastAPI, React, MongoDB, OCR, ML, Docker
+Live: https://sentinelai-rm0s.onrender.com
+Code: https://github.com/shravanbpatel954/SentinelAI
+
+### CargoLoop — AI backhaul matching for logistics
+Page: https://shravankumar.co.in/projects/cargoloop/
+FAR AWAY · semi-final · 2026 · Full-stack + AI
+35% of trucks drive home empty. CargoLoop fills them — shippers type a request in plain English, AI dispatches it.
+Problem: About a third of trucks return empty after delivery, earning nothing while shippers nearby can’t find transport.
+How it works: Plain-English request → Gemini extraction → Geocode → Match engine → AI explainer → Green credits
+- Agentic dispatcher: Gemini extracts cargo type, weight, urgency and route from a natural-language request.
+- Match engine scores capacity fit, route proximity, driver reliability and cold-chain needs — and explains each pick.
+- Live map radar with predictive risk flags, CO₂ savings as green credits, and an admin trust/verification console.
+Stack: React, Vite, FastAPI, MongoDB, Gemini, Leaflet, JWT
+Live: https://cargo-loop.onrender.com/
+Code: https://github.com/shravanbpatel954/CargoLoop
+
+### Neev — Find the missing foundation
+Page: https://shravankumar.co.in/projects/neev/
+Prasunex · Round 3 · 2026 · Team NEXUS
+Traces a child’s wrong answer back to the missing concept, then plans a ten-minute fix and rechecks it.
+Problem: A wrong answer is a symptom. Teachers need to know which underlying concept — which “brick” — is missing.
+How it works: Answer → Rules + Bayes → Concept graph → Repair game → Recheck Day 3 / 10
+- Bayesian diagnosis with information gain and knowledge tracing over a concept graph.
+- Classroom card detector, QR live rooms for phones, and offline sync with replay.
+- Round 3 prototype for Prasunex Innovathon 2026; runs as a static site or on Node/Docker.
+Stack: JavaScript, Node.js, Bayesian inference, PWA, Docker
+Live: https://neev-e3mt.onrender.com
+Code: https://github.com/shravanbpatel954/neev
+
+### MindGuard — On-device mental-health signals
+Page: https://shravankumar.co.in/projects/mindguard/
+Android · Feb – Mar 2026 · Developer · MCA project
+Isolation Forest risk scoring on phone-usage patterns — privacy-first, on the device.
+Problem: Early distress shows up as behaviour shifts on the phone, but sending that data to a server is a privacy non-starter.
+How it works: Usage signals → Feature windows → Isolation Forest → Risk score → CalmBot / alert
+- Screen time, app usage, mobility and night-time activity modules.
+- Isolation Forest risk scoring with CalmBot intervention.
+- Guardian alerts, live location sharing and Firebase workflows.
+Stack: React Native, Firebase, Isolation Forest, Node.js
+Code: https://github.com/shravanbpatel954/Mind-Guard
+APK: https://github.com/shravanbpatel954/my-portfolio-webdeveloper/releases/download/v1.0.0/MindGuard.apk
+
+### RealtorBazar — Real-estate platform · client
+Page: https://shravankumar.co.in/projects/realtorbazar/
+Live client project · Mar – Apr 2026 · Full-stack developer (solo)
+Listings platform with an admin dashboard for a property-broker client — in production.
+Problem: A broker needed to publish and update listings, pricing and photos without a developer.
+How it works: Admin dashboard → REST API → MongoDB → Listing pages → Deploy
+- Developed and deployed a real-estate platform for a property-broker client.
+- Admin dashboard to add, update and manage properties, pricing and images.
+- REST APIs with Node.js and Express for property management.
+Stack: React, Node.js, Express, MongoDB
+Live: https://realtorbazar.com
+
+### StudyBuddy — Adaptive learning with Gemini
+Page: https://shravankumar.co.in/projects/studybuddy/
+Live · Oct – Nov 2025 · Full-stack + LLM integration
+Gemini-generated study content and quizzes that adapt to each learner.
+Problem: Static question banks don’t adapt to where a learner actually is.
+How it works: Learner scores → Prompt builder → Gemini → Quiz + notes
+- Personalised study recommendations from learner performance.
+- Gemini API for dynamic content and adaptive quizzes.
+- Designed frontend, backend, database and deployment end-to-end.
+Stack: React, Node.js, Express, MongoDB, Gemini
+Live: https://studybuddy-kc2m.onrender.com
+Code: https://github.com/shravanbpatel954/studybuddy
+
+### Veloop Rewards — Zero-trust giveaway platform
+Page: https://shravankumar.co.in/projects/veloop/
+Live · 2026 · Full-stack developer
+“The browser is untrusted”: ACID transactions, fraud scoring and cryptographically random winner draws.
+Problem: High-stakes giveaways get gamed — double entries, replayed requests, rigged draws.
+How it works: Client (untrusted) → JWT + idempotency key → Zod + rate limit → Fraud score → ACID transaction → Random draw
+- Server-authoritative lifecycle with atomic multi-document MongoDB transactions and balance locks.
+- Helmet, CORS, rate limiting, Zod validation, idempotency keys and keyed-hash fraud scoring.
+- 16 automated security tests; responsive React UI from 320px to ultra-wide.
+Stack: React, Vite, Node.js, Express, MongoDB, Zod
+Live: https://veloop-vjf5.vercel.app/
+Code: https://github.com/shravanbpatel954/veloop
+
+### MU Inventory System — University of Mumbai · Exam Dept.
+Page: https://shravankumar.co.in/projects/mu-inventory/
+Institutional · Dec 2025 – Apr 2026 · Full-stack developer · team
+Purchases, challans, billing, stock issue and ledgers for the examination department.
+Problem: Department stock and billing lived in registers — slow to audit and easy to get wrong.
+How it works: Purchase entry → Challan → Billing → Stock issue → Ledger reports
+- Purchase entries, challans, billing, stock issue and ledger-based reporting.
+- Role-based admin, audit logs, vendor and item management.
+- Responsive dashboards in React with a Node.js + MySQL backend.
+Stack: React, Node.js, MySQL
+Code: https://github.com/shravanbpatel954/inventorysystem
+
+### Prepa — AI interview practice
+Page: https://shravankumar.co.in/projects/prepa/
+Live · 2024 · Full-stack developer
+Simulated interviews with video recording, speech-to-text and AI feedback.
+Problem: Practising interviews alone means never hearing what you got wrong.
+How it works: Question set → Video + audio → Speech-to-text → AI feedback
+- Simulated interview scenarios with AI-driven feedback.
+- Video recording and speech-to-text transcription.
+- Firebase authentication and backend services.
+Stack: React, Firebase, AI APIs, Speech-to-Text
+Live: https://prepa-d7e15.web.app
+Code: https://github.com/shravanbpatel954/Prepa-AI-Interview-Prep
+
+### TypeSprint — Real-time typing races
+Page: https://shravankumar.co.in/projects/typesprint/
+Real-time · 2025 · Developer
+Multiplayer typing competitions with live progress over WebSockets.
+Problem: Typing practice is more fun — and more useful — against other people, live.
+How it works: Room → Socket.IO events → Live progress → Results
+- Interactive real-time typing challenges.
+- Socket.IO for live communication and competition updates.
+Stack: Node.js, Socket.IO, JavaScript
+Code: https://github.com/shravanbpatel954/Speed-Typing
+
+### Resro Table Booking — Spring Boot microsite
+Page: https://shravankumar.co.in/projects/tablebooking/
+Java · Live · Dec 2025 · Developer
+Restaurant table booking on Spring Boot and PostgreSQL, shipped as a JAR and a Docker image.
+Problem: Small restaurants need simple online booking without a heavy platform.
+How it works: Booking form → Spring Boot API → PostgreSQL → Docker deploy
+- Java 17 + Spring Boot + Maven with PostgreSQL persistence.
+- Runs as a standalone JAR with env-based config, or as a Docker container on Render.
+Stack: Java, Spring Boot, PostgreSQL, Maven, Docker
+Live: https://table-booking-system-micro-springboot.onrender.com
+Code: https://github.com/shravanbpatel954/table-booking-system-micro-springboot
+
+### Nexus Helpdesk — Role-based ticketing system
+Page: https://shravankumar.co.in/projects/nexus/
+MERN · 2025 · Full-stack developer
+Helpdesk where employees raise tickets and admins manage departments, staff and stats.
+Problem: Internal IT requests lost in chat threads with no ownership or status.
+How it works: Employee ticket → JWT auth → Department routing → Admin dashboard
+- Admin and employee roles with JWT auth, bcrypt, Helmet and CORS.
+- Departments, employees, ticket lifecycle and admin stats.
+Stack: React, Node.js, Express, MongoDB, JWT
+Code: https://github.com/shravanbpatel954/nexus
+
+### AIO — Academic Information Organizer
+Page: https://shravankumar.co.in/projects/aio/
+Live · 2024 · Developer
+Organises academic resources, with AI-powered conversational recommendations.
+Problem: Course material is scattered across drives, chats and sites.
+How it works: Resources → Organiser → AI assistant
+- Helps users manage and access educational resources.
+- Explores AI-powered conversational recommendations and academic assistance.
+Stack: JavaScript, Web, AI integration
+Live: https://aio-5igz.onrender.com
+Code: https://github.com/shravanbpatel954/AIO-AI-Advisor
+
+### Lakshwear — E-commerce · startup collaboration
+Page: https://shravankumar.co.in/projects/lakshwear/
+Startup · 2024 · UI/UX + backend integration
+Worked with a clothing startup on UI/UX and backend features for its store.
+Problem: A young brand needed its storefront to look and work like a real shop.
+How it works: Catalogue → Cart → Checkout → Accounts
+- UI/UX improvements and backend feature integration for a startup’s e-commerce platform.
+Stack: JavaScript, React, UI/UX
+Live: https://lakshwear-full-stack-frontend.onrender.com/
+Code: https://github.com/shravanbpatel954/lakshwear
+
+### Creative Recycle — Sustainability web app
+Page: https://shravankumar.co.in/projects/crwa/
+Live · 2024 · Developer
+Ideas for recycling and repurposing everyday items creatively.
+Problem: People want to recycle but don’t know what to do with what they have.
+How it works: Item → Ideas → How-to
+- Promotes creative recycling with sustainability-oriented solutions.
+Stack: JavaScript, React
+Live: https://crwa.onrender.com/
+Code: https://github.com/shravanbpatel954/crwa
+
+## Skills
+- AI / ML: Python, RAG, Local LLMs, Gemini API, AI Agents, MCP, FAISS, ONNX, MiniLM, OCR, ML models, Streamlit
+- DevOps & Cloud: Docker, CI/CD, AWS EC2, S3, Textract, Rekognition, CloudWatch, SES, Render, Vercel, Railway, Git, GitHub, GitHub Copilot
+- Full-Stack: React, React Native, JavaScript, Node.js, Express, FastAPI, Java, Spring Boot, Socket.IO, MongoDB, MySQL, PostgreSQL, Firebase, JWT auth
+
+## Achievements
+- Innov8 Hackathon — Pixels 2026: Team StackStorm built DupSense. 600+ registered teams, top 60 in the offline finals at SIES College of Management Studies.
+- Top 4% on Unstop: Global rank 128,735 among 32M+ users, with 43 certificates and 2 achievements on the profile.
+- Prasunex Innovathon 2026 — Neev: Team NEXUS reached Round 3 with Neev, a tool that traces wrong answers to the missing concept underneath.
+- FAR AWAY — CargoLoop: CargoLoop — AI backhaul matching for empty trucks — advanced to the Round 2 / semi-final stage.
+
+## Certifications
+- Cloud Computing — NPTEL · IIT Kharagpur (Elite Silver · top 5%), May 2026
+- GitHub Copilot — Microsoft · GitHub (Valid to Nov 2028), Nov 2026
+- Intro to DevOps & DevSecOps — Simplilearn SkillUp, Nov 2026
+- Career Edge — AI Foundation — TCS iON (GenAI · prompt engineering), Oct 2026
+- DevOps Fundamentals — Skill India · NSDC, Aug 2026
+- Fundamentals of OOP — NPTEL · IIT Roorkee (Elite Silver · 77%), May 2026
+- Automation Essentials — Automation Anywhere, May 2026
+- Automated Software Testing — nasscom
+- Web Development Training — Internshala · Skill India, Jul 2025
+- Web Development Training — Internshala
+- Full-Stack Web Development — DevTown, Jan 2025
+
+## Education
+- Master of Computer Applications (MCA) — Bharati Vidyapeeth Institute of Management & IT (BVIMIT), Navi Mumbai (Sep 2025 – present)
+- B.Sc. Computer Science — N.E.S. Ratnam College of Arts, Science & Commerce, Mumbai (2022 – 2025)
+- Higher Secondary (PCMB) — Raminiranjan Jhunjhunwala College, Mumbai (2021 – 2022)

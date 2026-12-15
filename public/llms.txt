@@ -1,5 +1,7 @@
 # Shravankumar B. Patel
 
+Also known as: Shravan Patel, Shravan Kumar Patel, Shravan B. Patel, Shravan. Sometimes spelled Shrawan Patel or Shravanakumar Patel.
+
 > AI/ML engineer, DevOps and full-stack developer based in Navi Mumbai, Maharashtra, India. AI/ML Intern at 9A Business Connect (Oct 2026 – present) and MCA student at Bharati Vidyapeeth Institute of Management & IT (BVIMIT), Navi Mumbai. Open to AI/ML, DevOps and Full-Stack roles.
 
 - Website: https://shravankumar.co.in/
@@ -40,11 +42,24 @@
 - DevOps & cloud: Docker, CI/CD, AWS (EC2, S3, Textract, Rekognition, CloudWatch, SES), Render, Railway, Vercel, Git/GitHub
 - Full-stack: React.js, React Native, Node.js, Express.js, FastAPI, Socket.IO, MongoDB, MySQL, Firebase
 
+## Certifications
+- Cloud Computing — NPTEL, IIT Kharagpur (top 5%)
+- GitHub Copilot — Microsoft · GitHub (credential B1196E04C91A238A)
+- Introduction to DevOps & DevSecOps — Simplilearn SkillUp
+- Career Edge — AI Foundation — TCS iON
+- DevOps Fundamentals — Skill India · NSDC
+- Fundamentals of OOP — NPTEL, IIT Roorkee
+- Automation Essentials — Automation Anywhere
+- Automated Software Testing — nasscom
+- Full-Stack Web Development — DevTown; Web Development — Internshala · Skill India
+
 ## Education
 - MCA, BVIMIT, Navi Mumbai (Sep 2025 – present)
 - B.Sc. Computer Science, N.E.S. Ratnam College, Mumbai (2022 – 2025)
 
 ## Links
+- Full profile (every project in detail): https://shravankumar.co.in/llms-full.txt
+- All projects: https://shravankumar.co.in/projects/
 - Résumé (PDF): https://shravankumar.co.in/resume.pdf
 - GitHub: https://github.com/shravanbpatel954
 - LinkedIn: https://www.linkedin.com/in/shravan-kumar-patel/

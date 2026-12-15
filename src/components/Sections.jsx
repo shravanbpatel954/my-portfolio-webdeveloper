@@ -291,7 +291,7 @@ export const Footer = () => (
     <div className="container footer__grid">
       <div className="footer__brand">
         <a href="#top" className="footer__logo"><span>SP</span> {profile.name}</a>
-        <p>AI/ML · DevOps · Full-Stack — building document-AI, cloud deploys and full-stack products from Navi Mumbai, India.</p>
+        <p>Shravankumar (Shravan) Patel — AI/ML engineer, DevOps and full-stack developer building document-AI, cloud deploys and full-stack products from Navi Mumbai, India.</p>
       </div>
       <nav className="footer__col" aria-label="Footer">
         <p className="label">Explore</p>
@@ -300,6 +300,7 @@ export const Footer = () => (
         <a href="#skills">Skills</a>
         <a href="#achievements">Achievements</a>
         <a href="#contact">Contact</a>
+        <a href="/projects/">All project pages</a>
       </nav>
       <div className="footer__col">
         <p className="label">Elsewhere</p>
