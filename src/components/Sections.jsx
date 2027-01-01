@@ -312,7 +312,7 @@ export const Footer = () => (
     </div>
     <div className="container footer__bar">
       <span>© {new Date().getFullYear()} {profile.name}</span>
-      <span className="muted">Designed & built with React · updated Dec 2026</span>
+      <span className="muted">Designed & built with React · updated Jan 2027</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>

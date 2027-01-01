@@ -165,12 +165,56 @@
       #static-profile a {
         color: #c8f169;
       }
+      /* With JavaScript on, visitors see the boot screen from the first frame and the
+         text profile stays in the page, off screen. Without JavaScript (crawlers,
+         readers, a failed download) the profile is the page. */
+      html:not(.js) .boot {
+        display: none;
+      }
+      .js #static-profile {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
     </style>
+    <script>
+      (function (root) {
+        root.classList.add('js');
+        // if the app never arrives, fall back to the readable profile
+        setTimeout(function () {
+          if (document.getElementById('static-profile')) root.classList.remove('js');
+        }, 12000);
+      })(document.documentElement);
+    </script>
   </head>
   <body>
     <!-- Readable profile for crawlers that don't run JavaScript (Bing, AI bots).
          React replaces everything inside #root as soon as the app loads. -->
     <div id="root">
+      <!-- First frame. Same markup and classes as src/components/Loader.jsx, so the
+           hand-over to React is invisible. Keep the two in step. -->
+      <div class="loader boot" aria-hidden="true">
+        <div class="loader__inner">
+          <div class="loader__mark">
+            <span>SP</span>
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" /></svg>
+          </div>
+          <p class="loader__name">Shravankumar B. Patel</p>
+          <p class="loader__role">AI/ML · DevOps · Full-Stack</p>
+          <ul class="loader__log">
+            <li class="is-active"><span class="loader__prompt">&gt;</span><span class="loader__step">loading embeddings</span><span class="loader__state">…</span></li>
+            <li><span class="loader__prompt">&gt;</span><span class="loader__step">building vector index</span><span class="loader__state"></span></li>
+            <li><span class="loader__prompt">&gt;</span><span class="loader__step">warming up models</span><span class="loader__state"></span></li>
+            <li><span class="loader__prompt">&gt;</span><span class="loader__step">deploying portfolio</span><span class="loader__state"></span></li>
+          </ul>
+          <div class="loader__bar"><span style="transform: scaleX(0)"></span></div>
+          <p class="loader__pct">000%</p>
+        </div>
+      </div>
       <!-- seo:profile:start -->
       <main id="static-profile" style="font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 18px;color:#e9eaee;line-height:1.6">
       <h1>Shravankumar (Shravan) Patel — AI/ML Engineer, DevOps &amp; Full-Stack Developer</h1>

@@ -8,6 +8,7 @@ import Projects from './components/Projects';
 import Skills from './components/Skills';
 import SystemBg from './components/SystemBg';
 import { SectionDots, BackToTop } from './components/Extras';
+import Assistant from './components/chat/Assistant';
 import { About, Achievements, Education, Contact, Footer } from './components/Sections';
 import { RoleProvider } from './components/RoleContext';
 
@@ -155,6 +156,7 @@ function App() {
       <Footer />
       <SectionDots />
       <BackToTop />
+      {!loading && <Assistant />}
     </RoleProvider>
   );
 }

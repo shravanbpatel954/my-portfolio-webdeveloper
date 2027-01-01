@@ -3618,3 +3618,79 @@ html {
     display: none;
   }
 }
+
+/* ==========================================================================
+   Chat launcher (the panel's styles load with it, in chat/ChatPanel.css)
+   ========================================================================== */
+.ask {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 46;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 20px 0 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--surface-2);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.8);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  animation: ask-in 0.4s var(--ease) 0.3s backwards;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.ask svg {
+  color: var(--accent);
+}
+.ask:hover {
+  border-color: var(--muted);
+  background: var(--line);
+}
+.ask.is-open {
+  visibility: hidden;
+}
+@keyframes ask-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* back-to-top sits above the launcher */
+.totop {
+  right: 24px;
+  bottom: 88px;
+}
+@media (max-width: 720px) {
+  .ask__more {
+    display: none;
+  }
+  .ask {
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+  }
+  .totop {
+    right: 16px;
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ask {
+    animation: none;
+  }
+}
+@media print {
+  .ask {
+    display: none;
+  }
+}
