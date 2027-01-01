@@ -8,10 +8,12 @@ const hexToRgb = (hex) => {
   return `${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}`;
 };
 
-// Holds the active role lens. `locked` = the visitor picked one, so stop auto-rotating.
+// Holds the active role lens. `locked` = the visitor picked one; `settled` = they started
+// using the page. Either one stops the auto-rotation for good.
 export const RoleProvider = ({ children }) => {
   const [roleId, setRoleId] = useState(roles[0].id);
   const [locked, setLocked] = useState(false);
+  const [settled, setSettled] = useState(false);
 
   const role = roles.find((r) => r.id === roleId) || roles[0];
 
@@ -27,6 +29,8 @@ export const RoleProvider = ({ children }) => {
       role,
       roleId,
       locked,
+      rotating: !locked && !settled,
+      settle: () => setSettled(true),
       // user choice
       pickRole: (id) => {
         setLocked(true);
@@ -35,7 +39,7 @@ export const RoleProvider = ({ children }) => {
       // automatic rotation
       rotateRole: (id) => setRoleId(id),
     }),
-    [role, roleId, locked]
+    [role, roleId, locked, settled]
   );
 
   return <RoleContext.Provider value={value}>{children}</RoleContext.Provider>;

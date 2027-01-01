@@ -226,7 +226,7 @@ html {
   gap: 6px;
   white-space: nowrap;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: 0.02em;
   padding: 4px 10px;
   border-radius: 999px;
@@ -385,7 +385,7 @@ html {
 }
 .nav__idx {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   color: var(--muted);
 }
 .nav__cta {
@@ -1144,7 +1144,7 @@ body,
 }
 .label {
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
@@ -1324,7 +1324,7 @@ body,
 }
 .tile__kicker {
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: 0.04em;
   color: var(--text-2);
   margin-bottom: auto;
@@ -1432,7 +1432,7 @@ body,
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 11.5px;
+  font-size: 12px;
   padding: 5px 10px 5px 9px;
   border-radius: 999px;
   border: 1px solid rgba(var(--accent-rgb), 0.35);
@@ -1466,7 +1466,7 @@ body,
 }
 .pf__meta span {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--muted);
@@ -1590,7 +1590,7 @@ body,
 }
 .about__facts dt {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -1829,7 +1829,7 @@ body,
 }
 .xp__roles span {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   padding: 3px 8px;
   border-radius: 999px;
   color: var(--c);
@@ -1861,7 +1861,7 @@ body,
 }
 .filters button span {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
 }
 .filters button:hover {
@@ -1881,7 +1881,7 @@ body,
   align-items: center;
   gap: 8px;
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--accent);
 }
 .status .pulse {
@@ -1904,7 +1904,7 @@ body,
   border: 1px solid rgba(var(--accent-rgb), 0.3);
   background: rgba(var(--accent-rgb), 0.06);
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--text);
   white-space: nowrap;
   animation: stepGlow 4.8s ease-in-out infinite;
@@ -1970,7 +1970,7 @@ body,
   margin-bottom: 4px;
 }
 .flow--mini .flow__step {
-  font-size: 10.5px;
+  font-size: 12px;
   padding: 4px 8px;
   background: rgba(11, 12, 14, 0.8);
 }
@@ -2022,7 +2022,7 @@ body,
   border-radius: 6px;
   background: var(--bg);
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   color: var(--muted);
   white-space: nowrap;
   overflow: hidden;
@@ -2077,7 +2077,7 @@ body,
 }
 .media__label {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   color: var(--muted);
   text-align: center;
 }
@@ -2278,7 +2278,7 @@ body,
 }
 .rail__num {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   padding-top: 2px;
 }
@@ -2379,7 +2379,7 @@ body,
 }
 .search kbd {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   padding: 2px 7px;
   border-radius: 6px;
   border: 1px solid var(--line-strong);
@@ -2451,7 +2451,7 @@ body,
 }
 .pcard__period {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
 }
 .pcard h3 {
@@ -2484,7 +2484,7 @@ body,
   padding-top: 14px;
 }
 .pcard__foot .tags li {
-  font-size: 11px;
+  font-size: 12px;
   padding: 3px 8px;
 }
 .pcard__links {
@@ -2600,7 +2600,7 @@ body,
 }
 .drawer__facts dt {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -2734,7 +2734,7 @@ body,
 }
 .sk__tabmeta {
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--muted);
 }
 .sk__chev {
@@ -2774,7 +2774,7 @@ body,
 }
 .sk__eyebrow {
   font-family: var(--font-mono);
-  font-size: 11.5px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--c);
@@ -2806,7 +2806,7 @@ body,
 }
 .sk__stats dt {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--muted);
@@ -2864,7 +2864,7 @@ body,
 }
 .sk__logo b {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--c);
 }
 .sk__name {
@@ -2877,7 +2877,7 @@ body,
   align-items: center;
   gap: 6px;
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   color: var(--muted);
 }
 .sk__bar {
@@ -2997,7 +2997,7 @@ body,
   align-items: center;
   gap: 8px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--c);
@@ -3215,13 +3215,13 @@ button.cert:hover {
 .cert__detail {
   margin-top: 4px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--accent);
 }
 .cert__id {
   margin-top: 4px;
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12px;
   color: var(--muted);
   word-break: break-all;
 }
@@ -3238,7 +3238,7 @@ button.cert:hover {
   border: 1px solid rgba(var(--accent-rgb), 0.5);
   background: rgba(11, 12, 14, 0.85);
   backdrop-filter: blur(6px);
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--accent);
   transition: background 0.2s, color 0.2s;
@@ -3563,20 +3563,36 @@ html {
   .tilt {
     transform: none !important;
   }
-  .ilink {
-    width: 40px;
-    height: 40px;
-    border-radius: 11px;
+  .ilink,
+  .nav__toggle,
+  .pf__links a {
+    width: 44px;
+    height: 44px;
   }
-  .cert__verify {
-    padding-top: 7px;
-    padding-bottom: 7px;
+  .nav__brand,
+  .roleswitch button,
+  .filters button,
+  .search,
+  .sk__proj,
+  .sk__all,
+  .contact__email,
+  .footer__logo {
+    min-height: 44px;
+  }
+  /* the pill stays small over the thumbnail; its tap area is larger */
+  .cert__verify::before {
+    content: '';
+    position: absolute;
+    inset: -8px;
   }
   .footer__col {
-    gap: 2px;
+    gap: 0;
   }
-  .footer__col a {
-    padding: 8px 0;
+  .footer__col a,
+  .footer__bar a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
   }
   .certs__nav {
     display: none;
@@ -3691,6 +3707,95 @@ html {
 }
 @media print {
   .ask {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   Phones: a shorter page
+   ========================================================================== */
+@media (max-width: 720px) {
+  .section {
+    padding: 56px 0;
+  }
+  .about__facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 24px;
+  }
+  .about__facts div {
+    padding: 12px;
+  }
+  /* highlights swipe sideways; the next card peeks in */
+  .now {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    gap: 12px;
+    margin: 32px -18px 0;
+    padding: 0 18px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 18px;
+    scrollbar-width: none;
+  }
+  .now::-webkit-scrollbar {
+    display: none;
+  }
+  .now__card {
+    scroll-snap-align: start;
+  }
+  /* the full summary is one tap away, in the case study */
+  .pcard__summary {
+    display: none;
+  }
+  .sk__stats {
+    width: 100%;
+  }
+  .sk__core {
+    padding: 0;
+    border: 0;
+    white-space: nowrap;
+  }
+  .sk__stats div {
+    padding: 12px 4px;
+  }
+  .sk__stats dt {
+    letter-spacing: 0;
+  }
+  .ach {
+    gap: 12px;
+  }
+  .ach__card {
+    min-height: 208px;
+    padding: 20px;
+  }
+  .ach__stat {
+    margin-top: 16px;
+    font-size: 44px;
+  }
+  .certs {
+    margin-top: 32px;
+  }
+  .edu {
+    gap: 12px;
+  }
+  .edu__card {
+    padding: 16px;
+  }
+  .footer__bar a {
+    display: none;
+  }
+}
+/* featured-project tabs: two rows of three, so names are never cut off */
+@media (min-width: 721px) and (max-width: 1080px) {
+  .stage__rail {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 360px) {
+  .rail__num {
     display: none;
   }
 }

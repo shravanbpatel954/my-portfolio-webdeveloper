@@ -3,7 +3,7 @@ import { projects, roles } from '../data/content';
 import { useRole } from './RoleContext';
 import { ArrowUpRight, Close, GitHub, Download } from './Icons';
 
-const INITIAL = 6;
+const INITIAL = window.matchMedia('(max-width: 720px)').matches ? 3 : 6; // fewer on phones
 const ROTATE_MS = 7000;
 
 const filters = [{ id: 'all', label: 'All' }, ...roles.map((r) => ({ id: r.id, label: r.label }))];

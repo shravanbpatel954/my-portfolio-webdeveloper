@@ -9,7 +9,7 @@ const ROTATE_MS = 4500;
 const liveCount = projects.filter((p) => p.links.live).length;
 
 const RoleSwitch = () => {
-  const { roleId, locked, pickRole } = useRole();
+  const { roleId, rotating, pickRole } = useRole();
   return (
     <div className="roleswitch" role="tablist" aria-label="View portfolio as">
       {roles.map((r) => (
@@ -24,7 +24,7 @@ const RoleSwitch = () => {
         >
           <span className="roleswitch__dot" aria-hidden="true" />
           {r.label}
-          {roleId === r.id && !locked && (
+          {roleId === r.id && rotating && (
             <span className="roleswitch__timer" style={{ animationDuration: `${ROTATE_MS}ms` }} key={r.id} />
           )}
         </button>
@@ -128,7 +128,7 @@ const Marquee = () => {
 };
 
 const Hero = ({ ready }) => {
-  const { role, locked, rotateRole } = useRole();
+  const { role, rotating, rotateRole, settle } = useRole();
   const ref = useRef(null);
   const [inView, setInView] = useState(true);
 
@@ -140,15 +140,28 @@ const Hero = ({ ready }) => {
     return () => io.disconnect();
   }, []);
 
-  // Cycle through the role lenses until the visitor picks one (only while the hero is on screen).
+  // Hold the current role as soon as the visitor scrolls, taps or types,
+  // so the site never changes colour while someone is reading.
   useEffect(() => {
-    if (!ready || locked || !inView) return undefined;
+    if (!ready || !rotating) return undefined;
+    if (window.scrollY > 8 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      settle();
+      return undefined;
+    }
+    const events = ['scroll', 'wheel', 'touchstart', 'pointerdown', 'keydown'];
+    events.forEach((e) => window.addEventListener(e, settle, { passive: true }));
+    return () => events.forEach((e) => window.removeEventListener(e, settle));
+  }, [ready, rotating, settle]);
+
+  // Cycle through the role lenses until then (only while the hero is on screen).
+  useEffect(() => {
+    if (!ready || !rotating || !inView) return undefined;
     const t = setTimeout(() => {
       const i = roles.findIndex((r) => r.id === role.id);
       rotateRole(roles[(i + 1) % roles.length].id);
     }, ROTATE_MS);
     return () => clearTimeout(t);
-  }, [ready, locked, inView, role.id, rotateRole]);
+  }, [ready, rotating, inView, role.id, rotateRole]);
 
   return (
     <section ref={ref} className={`hero ${ready ? 'is-ready' : ''} ${inView ? '' : 'is-paused'}`} id="top">
