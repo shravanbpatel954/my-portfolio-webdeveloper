@@ -1,5 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import './ChatPanel.css';
+import { about } from '../../data/content';
 import { ask, STARTERS } from '../../data/assistant';
 import { ArrowUp, ArrowUpRight, Close, Refresh } from '../Icons';
 import WordReveal from './WordReveal';
@@ -9,7 +10,7 @@ const SHEET = '(max-width: 600px), (max-height: 520px)';
 
 const answer = (turns, question) => {
   const last = turns[turns.length - 1];
-  const a = ask(question, last && last.topic);
+  const a = ask(question, last && last.topic, last && last.a.follow);
   // stay on the same project until the conversation moves to another one
   return { question, a, topic: a.topic || (last && last.topic) };
 };
@@ -78,6 +79,9 @@ const Answer = ({ a, play, onFollow, onLeave, showFollow }) => (
         From {a.source.label}
       </a>
     )}
+    {a.also && (
+      <div className="chat__also"><Answer a={a.also} play={play} onLeave={onLeave} onFollow={onFollow} /></div>
+    )}
     {showFollow && a.follow && (
       <div className="chat__follow">
         {a.follow.map((f) => (
@@ -88,10 +92,15 @@ const Answer = ({ a, play, onFollow, onLeave, showFollow }) => (
   </div>
 );
 
-const ChatPanel = ({ onClose }) => {
+// A short beat before each answer, so it is clear a new one is coming.
+const THINK_MS = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 520;
+
+const ChatPanel = ({ onClose, suggestion }) => {
   const [turns, setTurns] = useState(restore);
   const [fresh, setFresh] = useState(-1); // index of the answer to animate
-  const [input, setInput] = useState('');
+  const [typing, setTyping] = useState(false);
+  // a first-time visitor finds the launcher's question ready to send
+  const [input, setInput] = useState(() => (turns.length ? '' : suggestion || ''));
   const panel = useRef(null);
   const field = useRef(null);
   const log = useRef(null);
@@ -114,6 +123,7 @@ const ChatPanel = ({ onClose }) => {
     vv?.addEventListener('scroll', fit);
     // opening the keyboard straight away would hide the suggestions on a phone
     (mq.matches ? panel : field).current?.focus({ preventScroll: true });
+    if (!mq.matches) field.current?.select();
     return () => {
       root.classList.remove('chat-locked');
       mq.removeEventListener('change', fit);
@@ -130,11 +140,18 @@ const ChatPanel = ({ onClose }) => {
     }
   }, [turns]);
 
-  // Bring the newest question to the top, so a long answer is read from its start.
+  useEffect(() => {
+    if (!typing) return undefined;
+    const t = setTimeout(() => setTyping(false), THINK_MS);
+    return () => clearTimeout(t);
+  }, [typing, turns]);
+
+  // Keep the newest answer in view. A long one is read from its question down; a short one
+  // stays at the bottom with the earlier messages above it.
   useLayoutEffect(() => {
     const last = log.current?.querySelector('.chat__turn:last-child');
     if (last) log.current.scrollTop = last.offsetTop - 16;
-  }, [turns]);
+  }, [turns, typing]);
 
   const send = (text) => {
     const question = text.trim().slice(0, 200);
@@ -142,6 +159,7 @@ const ChatPanel = ({ onClose }) => {
     setFresh(turns.length);
     setTurns([...turns, answer(turns, question)]);
     setInput('');
+    setTyping(THINK_MS > 0);
   };
 
   const reset = () => {
@@ -173,6 +191,7 @@ const ChatPanel = ({ onClose }) => {
   return (
     <section className="chat" role="dialog" aria-label="Ask about Shravan" ref={panel} tabIndex={-1} onKeyDown={onKeyDown}>
       <header className="chat__head">
+        <img className="chat__photo" src={about.photo} alt="" />
         <div>
           <h2>Ask about Shravan</h2>
           <p>Answers come from this portfolio</p>
@@ -197,7 +216,11 @@ const ChatPanel = ({ onClose }) => {
           turns.map((t, i) => (
             <div className="chat__turn" key={i}>
               <p className="chat__question">{t.question}</p>
-              <Answer a={t.a} play={i === fresh} showFollow={i === turns.length - 1} onFollow={send} onLeave={leave} />
+              {typing && i === turns.length - 1 ? (
+                <div className="chat__typing"><span className="sr-only">Looking that up</span><i /><i /><i /></div>
+              ) : (
+                <Answer a={t.a} play={i === fresh} showFollow={i === turns.length - 1} onFollow={send} onLeave={leave} />
+              )}
             </div>
           ))
         )}
